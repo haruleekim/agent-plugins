@@ -1,0 +1,50 @@
+{
+  "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
+  "name": "haruleekim",
+  "description": "A collection of agent plugins I use in my own work.",
+  "owner": {
+    "name": "Haru Kim",
+    "url": "https://github.com/haruleekim"
+  },
+  "plugins": [
+    {
+      "name": "korean",
+      "source": "./plugins/korean",
+      "version": "0.2.1",
+      "description": "Guidelines for writing clear, natural Korean.",
+      "author": {
+        "name": "Haru Kim",
+        "email": "haruleekim@icloud.com"
+      },
+      "keywords": [
+        "korean",
+        "grammar",
+        "style"
+      ],
+      "homepage": "https://github.com/haruleekim/agent-plugins/tree/main/plugins/korean",
+      "repository": "https://github.com/haruleekim/agent-plugins",
+      "license": "MIT",
+      "category": "writing"
+    },
+    {
+      "name": "writing",
+      "source": "./plugins/writing",
+      "version": "0.1.1",
+      "description": "Guidelines for writing and editing documentation, user-facing text, and code comments in any language.",
+      "author": {
+        "name": "Haru Kim",
+        "email": "haruleekim@icloud.com"
+      },
+      "keywords": [
+        "writing",
+        "editing",
+        "documentation",
+        "code-comments"
+      ],
+      "homepage": "https://github.com/haruleekim/agent-plugins/tree/main/plugins/writing",
+      "repository": "https://github.com/haruleekim/agent-plugins",
+      "license": "MIT",
+      "category": "writing"
+    }
+  ]
+}

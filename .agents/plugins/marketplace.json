@@ -1,0 +1,32 @@
+{
+  "name": "haruleekim",
+  "interface": {
+    "displayName": "Haru Kim"
+  },
+  "plugins": [
+    {
+      "name": "korean",
+      "source": {
+        "source": "local",
+        "path": "./plugins/korean"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Writing"
+    },
+    {
+      "name": "writing",
+      "source": {
+        "source": "local",
+        "path": "./plugins/writing"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Writing"
+    }
+  ]
+}
