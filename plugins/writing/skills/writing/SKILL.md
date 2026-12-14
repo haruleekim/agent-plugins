@@ -13,6 +13,8 @@ Identify the reader and what the piece should help them understand, decide, or d
 
 For example, the usage documentation of a thumbnail generator only needs "Returns the thumbnail as bytes and does not save it", because the caller needs nothing more to use the generator. But the reader of an architecture document needs to understand how the components work together, so that document should also say which component saves the thumbnail and when.
 
+If the request and its context do not make it clear who the reader is or what the piece is for, ask the user explicitly instead of guessing, because the whole piece depends on the answer.
+
 ## Self-contained writing
 
 Make the explanation understandable from the piece alone. Include the facts and assumptions that the reader needs, so that nothing depends on a chat, an earlier instruction, an issue number, or an undocumented previous state.
