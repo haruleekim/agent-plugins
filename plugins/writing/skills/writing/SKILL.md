@@ -33,19 +33,6 @@ Give every expression a single reading. Reread your draft as its reader would, a
 
 Precise wording should still read easily. Prefer plain conjunctions (*but*, *so*, *because*) to their formal counterparts (*however*, *therefore*, *moreover*), and refer back with a pronoun wherever only one referent is possible, repeating the noun only where there are two.
 
-## Edit qualifications for relevance
-
-Before returning prose, review its qualifications as an editing pass:
-
-1. For each caveat, status label, or statement of what the text does not mean, identify the specific fact that it adds, and the interpretation, decision, or action that depends on that fact. Delete the qualification if removing it would change none of these. In a rewrite, preserve the source's facts and degree of certainty, not every defensive phrase used to express them.
-2. State a shared qualification once, in a place that covers all the text it applies to. Within that scope, explain the subject in direct sentences. Repeat the qualification only for a genuinely separate risk, or for a passage that the reader will encounter on its own.
-3. Express a necessary limit through the relevant condition, consequence, or next step. Prefer this concrete information to a blanket statement that errors, compatibility, or outcomes are not guaranteed. But preserve uncertainty and operational warnings, and do not invent a safeguard or turn a proposal into an established fact.
-4. Reread the passage for continuity. Each remaining sentence should develop the explanation rather than defend the preceding sentence. Return the edited prose without describing this pass.
-
-For example, "Supported formats are undecided, so compatibility with every system must not be assumed" can become "The review will select the supported formats."
-
-In the same way, "Validation cannot prevent every error. A timed-out request may have succeeded; check its status before retrying" can become "A timed-out request may have succeeded; check its status before retrying." The failure condition and the required action both remain.
-
 ## Comments
 
 Use comments to explain the reasoning, constraints, and contracts that the intended reader cannot readily recover from the code. An inline comment should add information rather than restate the code around it. API documentation should describe the caller's contract, including, where relevant, preconditions, return values, errors, side effects, and thread-safety guarantees.

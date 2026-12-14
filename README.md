@@ -9,7 +9,7 @@ A collection of agent plugins I use in my own work.
 | Plugin | Version | Description |
 | --- | --- | --- |
 | [korean](plugins/korean) | 1.0.0 | Guidelines for writing clear, natural Korean. |
-| [writing](plugins/writing) | 0.2.0 | Guidelines for writing and editing documentation, user-facing text, and code comments in any language. |
+| [writing](plugins/writing) | 0.3.0 | Guidelines for writing and editing documentation, user-facing text, and code comments in any language. |
 
 ## Install
 
