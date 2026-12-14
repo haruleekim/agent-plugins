@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "korean",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Guidelines for writing clear, natural Korean.",
   "author": { "name": "Haru Kim", "email": "haruleekim@icloud.com" },
   "keywords": ["korean", "grammar", "style"],
@@ -9,6 +9,9 @@
   "repository": "https://github.com/haruleekim/agent-plugins",
   "license": "MIT",
   "extensions": {
+    "io.github.haruleekim": {
+      "acknowledgments": "The text of the `korean` skill is adapted from [fluent-korean](https://github.com/snflkd/fluent-korean), with thanks to [@snflkd](https://github.com/snflkd) for sharing the original work."
+    },
     "com.openai": {
       "interface": {
         "displayName": "Korean",

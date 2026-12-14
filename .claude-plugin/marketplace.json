@@ -10,7 +10,7 @@
     {
       "name": "korean",
       "source": "./plugins/korean",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Guidelines for writing clear, natural Korean.",
       "author": {
         "name": "Haru Kim",
@@ -29,7 +29,7 @@
     {
       "name": "writing",
       "source": "./plugins/writing",
-      "version": "0.7.3",
+      "version": "0.7.4",
       "description": "Guidelines for writing and editing documentation, user-facing text, and code comments in any language.",
       "author": {
         "name": "Haru Kim",
