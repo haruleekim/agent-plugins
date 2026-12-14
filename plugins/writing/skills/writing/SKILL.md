@@ -33,15 +33,19 @@ Give every expression a single reading. Reread your draft as its reader would, a
 
 Precise wording should still read easily. Prefer plain conjunctions (*but*, *so*, *because*) to their formal counterparts (*however*, *therefore*, *moreover*), and refer back with a pronoun wherever only one referent is possible, repeating the noun only where there are two.
 
-## Comments
+## Conventions for specific kinds of writing
+
+The conventions above apply to all prose. Each kind of writing below has conventions of its own as well, so follow them too whenever you do that kind of writing.
+
+### Markdown
+
+When a relationship, flow, sequence, or state machine is easier to see than to read, draw it, but draw it with Mermaid in a fenced ` ```mermaid ` block, not as hand-aligned ASCII boxes and arrows. Mermaid renders consistently and stays correct under edits, whereas an ASCII drawing skews as soon as a label grows by a single character. Plain text laid out as a tree, such as a directory listing, is still fine as text. Reserve Mermaid for the box-and-arrow and node-and-edge shapes that ASCII renders badly.
+
+### Comments
 
 Use comments to explain the reasoning, constraints, and contracts that the intended reader cannot readily recover from the code. An inline comment should add information rather than restate the code around it. API documentation should describe the caller's contract, including, where relevant, preconditions, return values, errors, side effects, and thread-safety guarantees.
 
 For example, `// retry: the API is eventually consistent` gives a reason that a maintainer can use, while `// retry to fix what the ticket reported` depends on context that the maintainer does not have. So state the reason in the comment.
-
-## Diagrams
-
-When a relationship, flow, sequence, or state machine is easier to see than to read, draw it, but draw it with Mermaid in a fenced ` ```mermaid ` block, not as hand-aligned ASCII boxes and arrows. Mermaid renders consistently and stays correct under edits, whereas an ASCII drawing skews as soon as a label grows by a single character. Plain text laid out as a tree, such as a directory listing, is still fine as text. Reserve Mermaid for the box-and-arrow and node-and-edge shapes that ASCII renders badly.
 
 ## Revision
 
