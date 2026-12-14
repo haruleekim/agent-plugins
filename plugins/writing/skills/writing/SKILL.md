@@ -19,7 +19,7 @@ Describe an external dependency through its input/output interfaces and its obse
 
 Match the explanation to the scope of the document. In a component's usage documentation, "Does not persist its output" already states the boundary. In an architecture document, "Persistence is handled by the sync service" can be useful when the document explains what is passed to that service and when.
 
-Write in the time frame that the reader needs. Describe current behavior in the present tense, and include history or future plans only when they help the reader understand the subject or belong to the purpose of the document. Mark each time frame explicitly, so that the reader can tell what exists now from what happened earlier or is planned. Never present a past state or a future plan as current behavior.
+Write in the time frame that the reader needs. Describe current behavior in the present tense, and include history or future plans only when they help the reader understand the subject or belong to the purpose of the document. Mark each time frame explicitly, so that the reader can tell what exists now from what happened earlier or is planned.
 
 Write about the subject alone, and leave out the instructions that shaped the text. Editorial instructions are there only to shape the content, the wording, and the emphasis, so carry out a request to add, rename, omit, or preserve material without narrating that decision. When an instruction rules something out, state the intended meaning directly. Mention the excluded alternative only if a reader who had never seen the instruction would need the distinction to understand the subject or to act correctly.
 
