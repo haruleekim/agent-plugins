@@ -39,7 +39,7 @@ The conventions above apply to all prose. Each kind of writing below has convent
 
 ### Markdown
 
-When a relationship, flow, sequence, or state machine is easier to see than to read, draw it, but draw it with Mermaid in a fenced ` ```mermaid ` block, not as hand-aligned ASCII boxes and arrows. Mermaid renders consistently and stays correct under edits, whereas an ASCII drawing skews as soon as a label grows by a single character. Plain text laid out as a tree, such as a directory listing, is still fine as text. Reserve Mermaid for the box-and-arrow and node-and-edge shapes that ASCII renders badly.
+When a relationship, flow, sequence, or state machine is easier to see than to read, draw it, but draw it with Mermaid, not as hand-aligned ASCII boxes and arrows. Mermaid renders consistently and stays correct under edits, whereas an ASCII drawing skews as soon as a label grows by a single character. Plain text laid out as a tree, such as a directory listing, is still fine as text. Reserve Mermaid for the box-and-arrow and node-and-edge shapes that ASCII renders badly.
 
 ### Comments
 

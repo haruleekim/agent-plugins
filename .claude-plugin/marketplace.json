@@ -29,7 +29,7 @@
     {
       "name": "writing",
       "source": "./plugins/writing",
-      "version": "0.5.1",
+      "version": "0.5.2",
       "description": "Guidelines for writing and editing documentation, user-facing text, and code comments in any language.",
       "author": {
         "name": "Haru Kim",
