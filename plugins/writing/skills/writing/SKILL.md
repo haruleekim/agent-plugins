@@ -11,7 +11,7 @@ These conventions apply to everything you write, in any language: every document
 
 Identify the reader and what the piece should help them understand, decide, or do. Use that purpose to choose the scope, the level of detail, and the structure. Assume only the knowledge that this reader is likely to have, and give them the context they need to follow the explanation.
 
-For example, the usage documentation of a thumbnail generator only needs "Returns the thumbnail as bytes and does not save it", because the caller needs nothing more to use the generator. But the reader of an architecture document needs to understand how the components work together, so that document should also say which component saves the thumbnail and when.
+For example, on the question of where a thumbnail is saved, the usage documentation of a thumbnail generator only needs "Returns the thumbnail as bytes and does not save it", because the caller needs nothing more to use the generator. But the reader of an architecture document needs to understand how the components work together, so such a document should also say which component saves the thumbnail and when.
 
 If the request and its context do not make it clear who the reader is or what the piece is for, ask the user explicitly instead of guessing, because the whole piece depends on the answer.
 
@@ -23,7 +23,7 @@ Write about the subject alone, and leave out the instructions that shaped the te
 
 Write in the time frame that the reader needs. Describe current behavior in the present tense, and include history or future plans only when they help the reader understand the subject or belong to the purpose of the document. Mark each time frame explicitly, so that the reader can tell what exists now from what happened earlier or is planned.
 
-When the piece has to mention something outside its subject, such as another system, another team, a regulation, or another document, describe that thing from the outside: what it requires, what it provides, and what it can be observed to do. Explain how it works inside only when that is part of the subject, as it is when the piece analyzes why the thing fails or compares it with an alternative. For example, in a document about an upload service it is enough to say that the thumbnail generator takes an image and a target width, returns the thumbnail as bytes, and rejects an image larger than 20 MB, because the reader does not need to know how the generator decodes and scales the image. Explain the details that you do include in the piece itself, so that the reader can follow the reasoning without reconstructing outside context.
+When the piece has to mention something outside its subject, such as another system, another team, a regulation, or another document, describe that thing from the outside: what it requires, what it provides, and what it can be observed to do. Explain how it works inside only when that is part of the subject, as when the piece analyzes why the thing fails or compares it with an alternative. For example, in a document about an upload service it is enough to say that the thumbnail generator takes an image and a target width, returns the thumbnail as bytes, and rejects an image larger than 20 MB, because the reader does not need to know how the generator decodes and scales the image. Where the piece does explain how the thing works inside, make the explanation complete enough for the reader to follow the reasoning without reconstructing outside context.
 
 ## Sentence wording
 
@@ -37,7 +37,7 @@ Precise wording should still read easily. Prefer plain conjunctions (*but*, *so*
 
 ## Conventions for specific kinds of writing
 
-The conventions above apply to all prose. Each kind of writing below has conventions of its own as well, so follow them too whenever you do that kind of writing.
+The kinds of writing below have conventions of their own, which apply in addition to those in the other sections.
 
 ### Markdown
 
