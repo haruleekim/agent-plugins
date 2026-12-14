@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "writing",
-  "version": "0.5.2",
+  "version": "0.6.0",
   "description": "Guidelines for writing and editing documentation, user-facing text, and code comments in any language.",
   "author": { "name": "Haru Kim", "email": "haruleekim@icloud.com" },
   "keywords": ["writing", "editing", "documentation", "code-comments"],

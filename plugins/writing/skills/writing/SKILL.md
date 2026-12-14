@@ -43,9 +43,11 @@ When a relationship, flow, sequence, or state machine is easier to see than to r
 
 ### Comments
 
-Use comments to explain the reasoning, constraints, and contracts that the intended reader cannot readily recover from the code. An inline comment should add information rather than restate the code around it. API documentation should describe the caller's contract, including, where relevant, preconditions, return values, errors, side effects, and thread-safety guarantees.
+What a comment should say depends on who reads it, and the two kinds of comment have different readers.
 
-For example, `// retry: the API is eventually consistent` gives a reason that a maintainer can use, while `// retry to fix what the ticket reported` depends on context that the maintainer does not have. So state the reason in the comment.
+A doc comment is attached to the declaration of a component, such as a function or a type. Its reader is someone who uses the component and reads the doc comment instead of the code. So a doc comment should let the reader understand not only what the component does but also the insight or the idea behind it. It should also state the contract that the caller relies on, including, where relevant, preconditions, return values, errors, side effects, and thread-safety guarantees.
+
+A comment that is not a doc comment is read together with the code around it, usually by an agent that is about to change that code. The agent can already see what the code does, so leave that out and explain *why* the code is written this way: the reasoning, the constraint, or the context that the code alone does not show.
 
 ## Revision
 
