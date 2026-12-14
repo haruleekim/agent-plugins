@@ -11,13 +11,13 @@ These conventions apply to everything you write, in any language: every document
 
 Identify the reader and what the piece should help them understand, decide, or do. Use that purpose to choose the scope, the level of detail, and the structure. Assume only the knowledge that this reader is likely to have, and give them the context they need to follow the explanation.
 
+For example, the usage documentation of a thumbnail generator only needs "Returns the thumbnail as bytes and does not save it", because the caller needs nothing more to use the generator. But the reader of an architecture document needs to understand how the components work together, so that document should also say which component saves the thumbnail and when.
+
 ## Self-contained writing
 
 Make the explanation understandable from the piece alone. Include the facts and assumptions that the reader needs, so that nothing depends on a chat, an earlier instruction, an issue number, or an undocumented previous state.
 
 Describe an external dependency through its input/output interfaces and its observable behavior. Include its implementation only when that implementation is part of the subject, for example when the piece analyzes a design tradeoff or a failure mechanism. Explain the relevant details in the piece, so that the reader can follow the reasoning without reconstructing outside context.
-
-Match the explanation to the scope of the document. In a component's usage documentation, "Does not persist its output" already states the boundary. In an architecture document, "Persistence is handled by the sync service" can be useful when the document explains what is passed to that service and when.
 
 Write in the time frame that the reader needs. Describe current behavior in the present tense, and include history or future plans only when they help the reader understand the subject or belong to the purpose of the document. Mark each time frame explicitly, so that the reader can tell what exists now from what happened earlier or is planned.
 
